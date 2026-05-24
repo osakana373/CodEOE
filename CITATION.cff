@@ -1,0 +1,54 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: CodEOE
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Wang
+    family-names: Zixuan
+    email: 1162828293@qq.com
+    affiliation: Wuhan University
+  - given-names: Hu
+    family-names: Yun
+    affiliation: Wuhan University
+  - given-names: Yuan
+    family-names: Mengying
+    affiliation: Wuhan University
+  - given-names: 'He '
+    family-names: Kang
+    affiliation: Wuhan University
+  - given-names: Li
+    family-names: Fei
+    affiliation: Wuhan University
+  - given-names: Ma
+    family-names: Huisheng
+    affiliation: North China Institute of Computing Technology
+  - given-names: Ji
+    family-names: Donghong
+    affiliation: Wuhan University
+  - given-names: Teng
+    family-names: Chong
+    affiliation: Wuhan University
+identifiers:
+  - type: doi
+    value: 10.1109/ICASSP55912.2026.11462240
+  - type: url
+    value: 'https://github.com/osakana373/CodEOE'
+repository-code: 'https://github.com/osakana373/CodEOE'
+abstract: >-
+  In this work, we propose a new task named CodEOE, which
+  aims to jointly extract Events and Opinions from multiple
+  documents. More details about the task can be found in our
+  paper.
+keywords:
+  - >-
+    Cross-Document, Sentiment Analysis, Opinion Mining,
+    Event Extraction
+license: Apache-2.0
+commit: CodEOE
+version: 2.0.0
+date-released: '2026-05-20'
